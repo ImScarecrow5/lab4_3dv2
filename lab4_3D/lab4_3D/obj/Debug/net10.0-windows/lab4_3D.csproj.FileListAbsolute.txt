@@ -1,0 +1,16 @@
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.Form1.resources
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.csproj.GenerateResource.cache
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.AssemblyInfoInputs.cache
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.AssemblyInfo.cs
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.csproj.CoreCompileInputs.cache
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\bin\Debug\net10.0-windows\lab4_3D.exe
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\bin\Debug\net10.0-windows\lab4_3D.deps.json
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\bin\Debug\net10.0-windows\lab4_3D.runtimeconfig.json
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\bin\Debug\net10.0-windows\lab4_3D.dll
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\bin\Debug\net10.0-windows\lab4_3D.pdb
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.dll
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\refint\lab4_3D.dll
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.pdb
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\lab4_3D.genruntimeconfig.cache
+C:\Users\vriil\source\repos\lab4_3D\lab4_3D\obj\Debug\net10.0-windows\ref\lab4_3D.dll
